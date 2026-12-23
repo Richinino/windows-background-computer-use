@@ -1,0 +1,11 @@
+{
+  "name": "computer-use",
+  "version": "0.1.0",
+  "description": "Lets Claude see, control and explain things on a Windows computer: a short screen context with your messages, the tools, and a guide for using them.",
+  "author": {
+    "name": "Richinino"
+  },
+  "homepage": "https://github.com/Richinino/windows-background-computer-use",
+  "repository": "https://github.com/Richinino/windows-background-computer-use",
+  "license": "Apache-2.0"
+}

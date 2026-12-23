@@ -1,0 +1,2 @@
+# files the hostile tests generate; removed after each test
+.hostile-*/

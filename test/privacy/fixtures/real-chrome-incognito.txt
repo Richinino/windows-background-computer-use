@@ -1,0 +1,29 @@
+window_id=10422738 pid=26648 elements=22 snapshot_id=s00000004 ui_tree_revision=1
+element_token for row [N] = s00000004:N (row [1] is "s00000004:1")
+
+- Window "Skusobna stranka - Google Chrome"
+  - Pane "Skusobna stranka - Google Chrome (Incognito)"
+          - [0] Button "Minimize" [id=view_1 actions=[invoke]]
+          - [1] Button "Maximize" [id=view_2 actions=[invoke]]
+          - [2] Button "Close" [id=view_4 actions=[invoke]]
+              - [3] Button "Back" [id=view_1001 enabled=false actions=[invoke]]
+              - [4] Button "Forward" [id=view_1002 enabled=false actions=[invoke]]
+              - [5] Button "Reload" [id=view_1003 actions=[invoke]]
+                - [6] Button "File" [id=view_1011 actions=[invoke]]
+                - [7] Edit "Address and search bar" [value="C:/Users/jana/cu-test/context/b.html" id=view_1012 help="Ask Google or type a URL" actions=[set_value,text]]
+                  - [8] Button "Bookmark this tab" [actions=[invoke]]
+              - [9] Button "Incognito" [id=view_1018 actions=[expand]]
+              - [10] Button "Chrome" [id=view_1007 actions=[expand]]
+            - ToolBar "Bookmarks" [id=view_1025]
+              - [11] Button "LEAKBOOK recepty" [id=view_1028 actions=[invoke]]
+              - [12] Document "Skusobna stranka" [value="file:///C:/Users/jana/cu-test/context/b.html" id=RootWebArea actions=[set_value,text,scroll]]
+                - Text "KEEP nadpis"
+                  - [13] TabItem "KEEP karta" [selected=true actions=[select]]
+                - [14] Edit "Meno" [value="KEEP Jana" actions=[set_value,text]]
+                - [15] Edit "Heslo" [password actions=[set_value,text]]
+                - [16] List [actions=[set_value]]
+                  - [17] ListItem "KEEP polozka" [selected=true actions=[invoke,select]]
+              - [18] Button "Tab search" [actions=[expand]]
+                - [19] TabItem "Skusobna stranka" [id=view_20 selected=true actions=[select]]
+                  - [20] Button "Close" [actions=[invoke]]
+            - [21] Button "New Tab" [actions=[invoke]]

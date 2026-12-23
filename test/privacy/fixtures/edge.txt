@@ -1,0 +1,22 @@
+- Window "Order form and 2 more pages - Personal - Microsoft​ Edge"
+  - Pane "Order form and 2 more pages - Personal - Microsoft​ Edge"
+    - Tab "Tab bar" [id=view_1005]
+      - [1] TabItem "Quiet garden" [id=view_20 selected=false actions=[select]]
+      - [2] TabItem "Order form" [id=view_20 selected=true actions=[select]]
+    - ToolBar "App bar" [id=view_1010]
+      - [5] Button "Back" [id=view_1001 enabled=false actions=[invoke]]
+      - [6] Edit "Address and search bar" [value="https://user:pw@shop.example.com/order?session=SECRETQ#top" id=view_1012 actions=[set_value]]
+      - [7] Button "Add this page to favorites (Ctrl+D)" [id=view_1013 actions=[invoke]]
+    - ToolBar "Favorites bar" [id=view_1028]
+      - [9] Button "Grandma recipes" [id=view_1031 actions=[invoke]]
+    - Document "Order form" [value="https://shop.example.com/order?session=SECRETQ#top" id=RootWebArea actions=[text]]
+      - Text "Your order"
+      - [12] Tab "Sections" [id=sections actions=[select]]
+        - [13] TabItem "Delivery" [id=tab-delivery selected=true actions=[select]]
+      - [14] Edit "Name" [value="Jana ľščťžýáíé€" id=name actions=[set_value]]
+      - [15] Edit "Password" [value="hunter2 "quoted" id=x" id=pw password actions=[set_value]]
+      - [16] Edit "Zopakujte heslo" [value="hunter3" id=pw2 actions=[set_value]]
+      - [17] Edit "Card code" [value="987" id=cvv actions=[set_value]]
+      - Edit "PIN" = "4321" [id=pin]
+      - [18] ListItem "Bread" [selected=true actions=[select]]
+      - [19] Button "Bookmarks help" [id=bh actions=[invoke]]

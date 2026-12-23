@@ -1,0 +1,38 @@
+window_id=7080364 pid=42376 elements=28 snapshot_id=s00000002 ui_tree_revision=1
+element_token for row [N] = s00000002:N (row [1] is "s00000002:1")
+
+- Window "Skusobna stranka - [InPrivate] - Microsoft​ Edge"
+  - Pane "Skusobna stranka - Microsoft Edge (InPrivate)"
+          - [0] Button "Minimize" [id=view_2 actions=[invoke]]
+          - [1] Button "Maximize" [id=view_3 actions=[invoke]]
+          - [2] Button "Close" [id=view_7 actions=[invoke]]
+            - ToolBar "App bar" [id=view_1000]
+              - [3] Button "Back" [id=view_1001 actions=[invoke]]
+              - [4] Button "Refresh" [id=view_1003 actions=[invoke]]
+                - [5] Button "File" [id=view_1015 actions=[expand]]
+                - [6] Edit "Address and search bar" [value="C:/Users/jana/cu-test/context/b.html" id=view_1017 help="Search or enter web address" actions=[expand,set_value,text]]
+                  - [7] Button "Add this page to favorites (Ctrl+D)" [id=view_1006 actions=[expand]]
+                - [8] Button "Favorites" [id=view_1007 actions=[expand]]
+              - [9] Button "InPrivate browsing" [id=view_1009 actions=[expand]]
+              - [10] Button "Settings and more (Alt+F). Something needs your attention." [id=view_1011 actions=[expand]]
+            - ToolBar "Favorites bar" [id=view_1041]
+              - [11] Button "Import favorites" [actions=[invoke]]
+              - Separator "Separator"
+              - [12] ListItem "LEAKBOOK jeden" [id=view_1044 actions=[invoke]]
+              - [13] ListItem "LEAKBOOK dva" [id=view_1044 actions=[invoke]]
+              - [14] ListItem "LEAKBOOK tri" [id=view_1044 actions=[invoke]]
+              - [15] ListItem "LEAKBOOK štyri" [id=view_1044 actions=[invoke]]
+              - [16] ListItem "LEAKBOOK recepty" [id=view_1044 actions=[invoke]]
+                    - [17] Document "Skusobna stranka" [value="file:///C:/Users/jana/cu-test/context/b.html" id=RootWebArea actions=[set_value,text,scroll]]
+                      - Text "KEEP nadpis"
+                        - [18] TabItem "KEEP karta" [selected=true actions=[select]]
+                      - [19] Edit "Meno" [value="KEEP Jana" actions=[set_value,text]]
+                      - [20] Edit "Heslo" [password actions=[set_value,text]]
+                      - [21] List [actions=[set_value]]
+                        - [22] ListItem "KEEP polozka" [selected=true actions=[invoke,select]]
+                - [23] Edit [actions=[set_value,text]]
+          - Tab "Tab bar"
+            - [24] Button "Search tabs" [id=view_1055 actions=[expand]]
+                - [25] TabItem "Skusobna stranka - Memory usage - 19.6 MB" [id=view_24 selected=true actions=[select]]
+                  - [26] Button "Close tab" [id=view_27 actions=[invoke]]
+            - [27] Button "New Tab" [id=view_28 actions=[invoke]]

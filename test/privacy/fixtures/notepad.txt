@@ -1,0 +1,21 @@
+window_id=1 pid=2 elements=14
+
+- Window "Recept na chlieb.txt – Poznámkový blok"
+    - Tab "Karty" [id=Tabs]
+      - [1] List "Karty" [id=TabListView actions=[scroll]]
+        - [2] TabItem "LEAK darčeky.txt. Neupravené." [selected=false actions=[select]]
+          - Text "LEAK darčeky.txt"
+          - [3] Button "Zavrieť kartu" [id=CloseButton actions=[invoke]]
+        - [4] TabItem "Recept na chlieb.txt. Upravené." [selected=true actions=[select]]
+          - Text "Recept na chlieb.txt"
+          - [5] Button "Zavrieť kartu" [id=CloseButton actions=[invoke]]
+        - [6] TabItem "LEAK plán cesty. Neupravené." [selected=false actions=[select]]
+          - Text "LEAK plán cesty"
+            - [7] Document "Textový editor" [value="Múka
+- voda
+soľ [1 lyžica]" id=RichEditD2DPT actions=[set_value,text]]
+      - [8] Button "Pridať novú kartu" [id=AddButton actions=[invoke]]
+      - [9] Button "Prejsť na LEAK plán cesty" [actions=[invoke]]
+    - [10] MenuItem "Súbor" [actions=[expand]]
+    - [11] MenuItem "Upraviť" [actions=[expand]]
+    - Text "Ln 1, Col 1"

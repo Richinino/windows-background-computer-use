@@ -1,0 +1,27 @@
+window_id=3148200 pid=26648 elements=19 snapshot_id=s00000003 ui_tree_revision=1
+element_token for row [N] = s00000003:N (row [1] is "s00000003:1")
+
+- Window "LEAKTAB zahrada - Google Chrome"
+  - Pane "LEAKTAB zahrada - Google Chrome"
+          - [0] Button "Minimize" [id=view_1 actions=[invoke]]
+          - [1] Button "Maximize" [id=view_2 actions=[invoke]]
+          - [2] Button "Close" [id=view_4 actions=[invoke]]
+              - [3] Button "Back" [id=view_1001 enabled=false actions=[invoke]]
+              - [4] Button "Forward" [id=view_1002 enabled=false actions=[invoke]]
+              - [5] Button "Reload" [id=view_1003 actions=[invoke]]
+                - [6] Button "File" [id=view_1011 actions=[invoke]]
+                - [7] Edit "Address and search bar" [value="C:/Users/jana/cu-test/context/a.html" id=view_1012 help="Search Google or type a URL" actions=[set_value,text]]
+                  - [8] Button "Bookmark this tab" [actions=[invoke]]
+              - [9] Button "You" [id=view_1018 actions=[expand]]
+              - [10] Button "Chrome" [id=view_1007 actions=[expand]]
+            - ToolBar "Bookmarks" [id=view_1025]
+              - ToolBar "Saved Tab Groups"
+                - [11] Button "Tab groups" [actions=[expand]]
+              - Separator "Separator"
+              - [12] Button "LEAKBOOK recepty" [id=view_1028 actions=[invoke]]
+              - [13] Button "Tab search" [actions=[expand]]
+                - [14] TabItem "LEAKTAB zahrada - Memory usage - 16.6 MB" [id=view_20 selected=true actions=[select]]
+                  - [15] Button "Close" [actions=[invoke]]
+                - [16] TabItem "Skusobna stranka" [id=view_20 selected=false actions=[select]]
+                  - [17] Button "Close" [actions=[invoke]]
+            - [18] Button "New Tab" [actions=[invoke]]

@@ -1,0 +1,48 @@
+{
+  "name": "windows-background-computer-use",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server that lets Claude Code and other AI agents see, click, type and draw in Windows apps in the background, without taking over your mouse.",
+  "keywords": [
+    "computer-use",
+    "computer-use-agent",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "windows",
+    "windows-automation",
+    "ui-automation",
+    "desktop-automation",
+    "ai-agents",
+    "gui-agent",
+    "accessibility-tree"
+  ],
+  "homepage": "https://github.com/Richinino/windows-background-computer-use",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Richinino/windows-background-computer-use.git"
+  },
+  "bugs": "https://github.com/Richinino/windows-background-computer-use/issues",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "koffi": "3.5.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "electron": "45.8.2",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "computer-use-local",
+  "owner": { "name": "computer-use" },
+  "description": "Miestny zdroj pluginu computer-use",
+  "plugins": [
+    { "name": "computer-use", "source": "./", "description": "Ovládanie a kontext notebooku pre Claude Code" }
+  ]
+}

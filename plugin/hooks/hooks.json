@@ -1,0 +1,12 @@
+{
+  "description": "Pridá k správe krátky opis toho, čo je na obrazovke notebooku",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/context-hook.mjs"], "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

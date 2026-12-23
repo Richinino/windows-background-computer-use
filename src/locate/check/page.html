@@ -1,0 +1,30 @@
+<!doctype html><html lang="sk"><meta charset="utf-8"><title>CU locate test</title>
+<style>body{margin:24px;font:18px/1.6 Georgia,serif;width:720px}h1{font-size:26px}.far{margin-top:2600px}.box{height:90px;overflow:auto;border:1px solid #888}</style>
+<h1>Skúšobná stránka</h1>
+<p id="p1">Prvá veta stojí celkom vpredu. Táto veta sa celá zmestí do riadku. Tretia veta len dopĺňa odsek a pokračuje ďalej, aby sa odsek zalomil na viac riadkov a bolo čo hľadať.</p>
+<p id="p2">Krátky začiatok. Dlhá veta, ktorá sa nezmestí do jedného riadku, pretože má naozaj veľa slov a preto sa musí zalomiť na druhý riadok. Koniec odseku.</p>
+<p id="p3">Pred ňou je text. Veta s <b>tučným slovom</b> a <a href="#x">odkazom vnútri</a> patrí dokopy. Za ňou je text.</p>
+<p id="p4">Medzery:&nbsp;100&nbsp;km za hodinu je veľ&shy;mi rýchlo, H<sub>2</sub>O je voda a x<sup>2</sup> + 1 = 5.</p>
+<p id="p5">Opakovaná veta. Niečo medzi tým. Opakovaná veta.</p>
+<p><button aria-label="Uložiť zmeny natrvalo">OK</button> <input id="in" value="Text vo vstupnom poli formulára" style="font:18px Georgia;width:420px"> <input type="password" value="tajneheslo"></p>
+<p><textarea id="ta" rows="2" cols="50">Riadok v textovom poli.</textarea></p>
+<div class="box"><p id="p6">Hore v posuvnom rámčeku.</p><p style="margin-top:300px" id="p7">Schované dole v rámčeku.</p></div>
+<p id="far" class="far">Veta odrolovaná ďaleko dole.</p><div id="many"></div>
+<script>
+const Q = [['jedna veta','p1','Táto veta sa celá zmestí do riadku.'],['dva riadky','p2','Dlhá veta, ktorá sa nezmestí do jedného riadku, pretože má naozaj veľa slov a preto sa musí zalomiť na druhý riadok.'],
+ ['tučné slovo a odkaz','p3','Veta s tučným slovom a odkazom vnútri patrí dokopy.'],['pevné medzery','p4','100\u00a0km za hodinu je veľ\u00admi rýchlo'],['vzorec','p4','H2O je voda a x2 + 1 = 5.'],['opakovaná 1','p5','Opakovaná veta.',0],['opakovaná 2','p5','Opakovaná veta.',1]];
+const many = +new URLSearchParams(location.search).get('n') || 0;
+document.getElementById('many').innerHTML = Array.from({ length: many }, (_, i) => `<p>Riadok číslo ${i} v dlhom dokumente.</p>`).join('');
+function rects(id, text, nth = 0) {
+  const w = document.createTreeWalker(document.getElementById(id), NodeFilter.SHOW_TEXT), at = []; let all = '';
+  while (w.nextNode()) { const n = w.currentNode; for (let i = 0; i < n.data.length; i++) at.push([n, i]); all += n.data; }
+  let i = -1; for (let k = 0; k <= nth; k++) i = all.indexOf(text, i + 1);
+  const r = document.createRange(); r.setStart(...at[i]); const e = at[i + text.length - 1]; r.setEnd(e[0], e[1] + 1);
+  return [...r.getClientRects()].map(b => [b.left, b.top, b.right, b.bottom]);
+}
+const post = o => fetch('/report', { method: 'POST', body: JSON.stringify(o) });
+const truth = () => post({ truth: Q.map(([name, id, text, nth]) => ({ name, text, nth, rects: rects(id, text, nth) })), dpr: devicePixelRatio, scroll: scrollY });
+const state = why => { const a = document.activeElement; post({ why, selection: String(getSelection()), field: a && a.selectionStart !== undefined ? a.value.slice(a.selectionStart, a.selectionEnd) : null, active: a && a.id || a?.tagName, focused: document.hasFocus(), scroll: scrollY }); };
+addEventListener('load', () => setTimeout(truth, 300)); addEventListener('resize', () => setTimeout(truth, 100)); addEventListener('scroll', () => state('scroll'));
+document.addEventListener('selectionchange', () => state('selection')); document.addEventListener('focusin', () => state('focusin')); addEventListener('focus', () => state('window focus'));
+</script></html>

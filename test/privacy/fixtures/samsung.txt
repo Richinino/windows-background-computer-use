@@ -1,0 +1,17 @@
+- Window "Doc | Part Studio - Samsung Browser"
+  - Pane "Doc | Part Studio - Samsung Browser"
+          - [3] Button "Back" [id=view_1001 actions=[invoke]]
+          - [4] Button "Reload" [id=view_1003 actions=[invoke]]
+                  - [8] Group "Address and search bar, cad.example.com/documents/abc?token=SECRETQ#frag" [id=view_1012 help="Search or enter URL" actions=[invoke]]
+            - ToolBar "Bookmarks" [id=view_1028]
+              - [19] Button "My mail" [id=view_1031 actions=[invoke]]
+              - [20] Button "Recipes folder" [id=view_1032 actions=[expand]]
+            - [26] Button "Search tabs" [actions=[invoke]]
+                - [27] Tab "group work - 2 tabs, First page, Second page - Expanded" [actions=[expand]]
+                - [28] TabItem "First page - Part of group work - Memory usage - 46 MB" [id=view_20 selected=false actions=[select]]
+                  - [29] Button "Close" [id=view_21 actions=[invoke]]
+                - [30] TabItem "Second page - Part of group work - Memory usage - 51 MB" [id=view_20 selected=false actions=[select]]
+                - [39] TabItem "Doc | Part Studio - Memory usage - 778 MB" [id=view_20 selected=true actions=[select]]
+            - [41] Button "Close First page" [actions=[invoke]]
+        - Pane "Sidebar and side panel"
+          - [50] Button "Holiday plans" [actions=[invoke]]

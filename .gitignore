@@ -1,0 +1,7 @@
+node_modules/
+dist/
+__pycache__/
+*.log
+bench-out/
+.cache/
+.vitest/

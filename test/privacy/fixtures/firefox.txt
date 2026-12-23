@@ -1,0 +1,14 @@
+- Window "Weather today — Mozilla Firefox"
+  - [1] MenuItem "File" [actions=[expand]]
+  - ToolBar "Browser tabs" [id=TabsToolbar]
+    - Tab "Browser tabs" [id=tabbrowser-tabs]
+      - [3] TabItem "Quiet garden" [selected=false actions=[select]]
+      - [4] TabItem "Weather today" [selected=true actions=[select]]
+  - ToolBar "Navigation" [id=nav-bar]
+    - [6] Button "Back" [id=back-button actions=[invoke]]
+    - [7] ComboBox "Search with Example or enter address" [value="weather.example.org/today?u=SECRETQ" id=urlbar-input actions=[set_value]]
+    - [8] ListItem "Quiet garden — Switch to Tab" [actions=[invoke]]
+  - ToolBar "Bookmarks Toolbar" [id=PersonalToolbar]
+    - [10] Button "Grandma recipes" [actions=[invoke]]
+  - Document "Weather today" [value="https://weather.example.org/today?u=SECRETQ"]
+    - Text "Sunny, 12 °C"

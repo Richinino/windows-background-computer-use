@@ -1,0 +1,14 @@
+{
+  "name": "windows-background-computer-use",
+  "owner": {
+    "name": "Richinino"
+  },
+  "description": "Control Windows apps in the background from Claude Code",
+  "plugins": [
+    {
+      "name": "computer-use",
+      "source": "./plugin",
+      "description": "Lets Claude see, control and explain things on a Windows computer: a short screen context with your messages, the tools, and a guide for using them."
+    }
+  ]
+}

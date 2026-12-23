@@ -1,0 +1,21 @@
+Windows Background Computer Use
+Copyright 2026 Richinino
+https://github.com/Richinino/windows-background-computer-use
+
+This product includes software derived from other projects.
+
+Screen MCP Overlay
+Copyright 2026 XelQore
+https://github.com/abdallah913/screen-mcp-overlay (commit 950240e65a6fa8606fddd6398ae5982eb3f962d4)
+Licensed under the Apache License, Version 2.0. A copy of the license is in src/overlay/LICENSE-APACHE-2.0.txt.
+
+Files derived from it, all changed by this project (each file says what was changed):
+  src/overlay/geometry.ts        from src/shared/geometry.ts and src/shared/layout.ts
+  src/overlay/shapes.ts          from src/renderer/overlay/overlay.ts, src/shared/layout.ts and src/shared/palette.ts
+  src/overlay/caption.ts         from src/shared/layout.ts
+  src/overlay/electron.ts        from src/main/overlay.ts and src/main/displays.ts
+  src/overlay/page/page.js       from src/renderer/overlay/overlay.ts
+  src/overlay/page/page.css      from src/renderer/overlay/overlay.css
+
+The NOTICE file of Screen MCP Overlay also lists components of its packaged application (Electron, the MCP SDK, zod
+and Rust crates). None of them was copied from it into this repository.

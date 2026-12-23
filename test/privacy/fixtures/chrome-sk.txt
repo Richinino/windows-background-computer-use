@@ -1,0 +1,18 @@
+- Window "Recept na chlieb - Google Chrome"
+  - Pane "Recept na chlieb - Google Chrome"
+    - Pane "Recept na chlieb - Google Chrome"
+        - Tab
+          - [1] TabItem "Tichá záhrada" [selected=false actions=[select]]
+          - [2] TabItem "Recept na chlieb" [selected=true actions=[select]]
+        - ToolBar "Neznámy názov lišty"
+          - [4] Button "Darčeky pre mamu" [actions=[invoke]]
+          - [5] Button "Ďalšie záložky" [actions=[expand]]
+        - [6] Button "Obnoviť" [id=view_1003 actions=[invoke]]
+        - [7] Edit "Adresný riadok a panel vyhľadávania" [value="recepty.example.sk/chlieb" actions=[set_value]]
+    - Document "Recept na chlieb" [value="https://recepty.example.sk/chlieb" id=RootWebArea]
+      - Text "Múka, voda, soľ"
+      - Document "Platba" [value="https://checkout.stripe.com/pay/abc" id=RootWebArea]
+        - [20] Edit "Number" [value="4111 1111" actions=[set_value]]
+      - [21] Hyperlink "Ďalší recept" [value="https://recepty.example.sk/kolac" actions=[invoke]]
+    - Document "Záložky" [value="chrome://bookmarks-side-panel.top-chrome/" id=RootWebArea]
+      - [30] TreeItem "Tajný výlet" [actions=[select]]

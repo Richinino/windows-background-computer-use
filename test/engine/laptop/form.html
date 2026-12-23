@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>CU engine form</title>
+<style>body{font:16px system-ui;margin:16px}input,button{font:inherit;margin:4px}#k{width:400px;height:200px;background:#000}</style>
+<h1 id="s">STATUS n=0 last=none</h1>
+<label>Meno <input id="a" aria-label="Meno"></label><label>Mesto <input id="b" aria-label="Mesto"></label>
+<button id="save">Uložiť</button><button id="noop">Nič</button><button id="off" disabled>Vypnuté</button><button id="dlg">Dialóg</button>
+<p id="echo">ECHO</p><div id="k"></div>
+<script>
+let n=0;const show=l=>s.textContent=`STATUS n=${++n} last=${l}`;
+save.onclick=()=>{show('save');echo.textContent='ECHO '+a.value+' | '+b.value};
+dlg.onclick=()=>{show('dlg');setTimeout(()=>alert('Naozaj?'),50)};
+</script>

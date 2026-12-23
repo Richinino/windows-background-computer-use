@@ -1,0 +1,37 @@
+window_id=4459548 pid=42376 elements=26 snapshot_id=s00000001 ui_tree_revision=1
+element_token for row [N] = s00000001:N (row [1] is "s00000001:1")
+
+- Window "LEAKTAB zahrada and 1 more page - Profile 1 - Microsoft​ Edge"
+  - Pane "LEAKTAB zahrada - Microsoft Edge"
+          - [0] Button "Minimize" [id=view_2 actions=[invoke]]
+          - [1] Button "Maximize" [id=view_3 actions=[invoke]]
+          - [2] Button "Close" [id=view_7 actions=[invoke]]
+            - ToolBar "App bar" [id=view_1000]
+              - [3] Button "Back" [id=view_1001 actions=[invoke]]
+              - [4] Button "Refresh" [id=view_1003 actions=[invoke]]
+                - [5] Button "File" [id=view_1015 actions=[expand]]
+                - [6] Edit "Address and search bar" [value="C:/Users/jana/cu-test/context/a.html" id=view_1017 help="Search or enter web address" actions=[expand,set_value,text]]
+                  - [7] Button "Add this page to favorites (Ctrl+D)" [id=view_1006 actions=[expand]]
+                - [8] Button "Favorites" [id=view_1007 actions=[expand]]
+              - [9] Button "Personal Profile, Please check notification" [id=view_1009 actions=[expand]]
+              - [10] Button "Settings and more (Alt+F)" [id=view_1011 actions=[expand]]
+              - [11] Button "Chat" [id=view_1082 actions=[expand]]
+            - ToolBar "Favorites bar" [id=view_1041]
+              - ToolBar "Saved Tab Groups"
+                - [12] Button "Tab groups" [actions=[expand]]
+              - Separator "Separator"
+              - [13] Button "Import favorites" [actions=[invoke]]
+              - Separator "Separator"
+              - [14] ListItem "LEAKBOOK jeden" [id=view_1044 actions=[invoke]]
+              - [15] ListItem "LEAKBOOK dva" [id=view_1044 actions=[invoke]]
+              - [16] ListItem "LEAKBOOK tri" [id=view_1044 actions=[invoke]]
+              - [17] ListItem "LEAKBOOK štyri" [id=view_1044 actions=[invoke]]
+              - [18] ListItem "LEAKBOOK recepty" [id=view_1044 actions=[invoke]]
+                - [19] Edit [actions=[set_value,text]]
+          - Tab "Tab bar"
+            - [20] Button "Search tabs" [id=view_1055 actions=[expand]]
+                - [21] TabItem "LEAKTAB zahrada - Memory usage - 19.0 MB" [id=view_24 selected=true actions=[select]]
+                  - [22] Button "Close tab" [id=view_27 actions=[invoke]]
+                - [23] TabItem "Skusobna stranka" [id=view_24 selected=false actions=[select]]
+                  - [24] Button "Close tab" [id=view_27 actions=[invoke]]
+            - [25] Button "New Tab" [id=view_28 actions=[invoke]]
