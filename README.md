@@ -91,9 +91,10 @@ You need Windows 11, [Node.js 24 or newer](https://nodejs.org) and Git. No admin
 git clone https://github.com/Richinino/windows-background-computer-use.git
 cd windows-background-computer-use
 npm ci
+node node_modules\electron\install.js
 ```
 
-If `node_modules\electron\dist\electron.exe` is missing afterwards, run `node node_modules\electron\install.js`.
+The last line downloads Electron, which newer versions of npm no longer do by themselves.
 
 **2. Get Cua Driver 0.84.1** from its official release. The service refuses any other version.
 
@@ -103,7 +104,14 @@ Invoke-WebRequest "https://github.com/trycua/cua/releases/download/cua-driver-rs
 (Get-FileHash $zip).Hash -eq "31780f43beae61b25a8f20d0af99fb7e19c0fcfd016c5ff9d08211d3a161f4a7"
 ```
 
-If the last line says `True`, unpack `cua-driver.exe` to `%APPDATA%\Computer Use\driver\`. If it says `False`, delete the file.
+If the last line says `False`, delete the file and stop. If it says `True`, unpack it where the service looks for it:
+
+```powershell
+$dir = "$env:APPDATA\Computer Use\driver"
+Expand-Archive $zip . -Force
+New-Item -ItemType Directory -Force $dir | Out-Null
+Copy-Item "cua-driver-rs-0.84.1-windows-x86_64-cli\*" $dir
+```
 
 **3. Start it** by double-clicking `src\service\start.cmd`. A dot appears next to the clock. It does not start with Windows.
 

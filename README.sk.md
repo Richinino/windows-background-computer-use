@@ -14,16 +14,17 @@ Služba na Windows notebooku, cez ktorú Claude vidí, čo je na obrazovke, ovl�
 
 Na notebooku treba Node.js 24 alebo novší. V PowerShelli:
 
-1. Skopíruj priečinok tohto repa na notebook a v ňom nainštaluj knižnice:
+1. Stiahni toto repo (`git clone https://github.com/Richinino/windows-background-computer-use.git`) a v jeho priečinku nainštaluj knižnice:
    ```powershell
    npm ci
+   node node_modules\electron\install.js
    ```
-   Ak chýba súbor `node_modules\electron\dist\electron.exe`, spusti `node node_modules\electron\install.js`.
+   Druhý riadok stiahne Electron, novšie verzie npm to samy nerobia.
 2. Z oficiálnych vydaní [trycua/cua](https://github.com/trycua/cua/releases) stiahni Cua Driver **0.84.1**, súbor `cua-driver-rs-0.84.1-windows-x86_64-cli.zip`. Over ho; výsledok musí byť `31780f43beae61b25a8f20d0af99fb7e19c0fcfd016c5ff9d08211d3a161f4a7`:
    ```powershell
    (Get-FileHash .\cua-driver-rs-0.84.1-windows-x86_64-cli.zip).Hash.ToLower()
    ```
-3. Rozbaľ `cua-driver.exe` do `%APPDATA%\Computer Use\driver\`. Inú verziu služba odmietne spustiť.
+3. Rozbaľ zip a všetky súbory z priečinka v ňom skopíruj do `%APPDATA%\Computer Use\driver\`. Inú verziu služba odmietne spustiť.
 4. Spusti dvojklikom `src\service\start.cmd`. Pri hodinách sa objaví bodka.
 
 Služba sa nespúšťa sama so štartom Windows. Nepotrebuje práva správcu, a nespúšťaj ju s nimi.
